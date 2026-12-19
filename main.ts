@@ -2,7 +2,7 @@ import { mkdirSync, writeFileSync } from "node:fs";
 
 // Final: a clear name, then Santa's own reason, one line, well under 280 chars.
 const line =
-  "Pudding! I chose him because he hums carols the whole flight, and I've noticed my sleigh climbs higher whenever somebody up front is happy.";
+  "Humbug! Santa chose him because he grumbles at every rooftop, yet he's the only reindeer who waits, wings folded, until the last child's light goes out.";
 
 if (line.length > 280 || line.includes("\n")) throw new Error("bad line");
 
